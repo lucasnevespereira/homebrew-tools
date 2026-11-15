@@ -1,8 +1,8 @@
 class Canape < Formula
   desc "Control the TV and share the Wi-Fi on any network"
   homepage "https://github.com/lucasnevespereira/canape"
-  url "https://github.com/lucasnevespereira/canape/archive/refs/tags/v0.8.0.tar.gz"
-  sha256 "de5ea0b8f7f1330bd3872c4a029620e11861a523906136347d0109d209e6b451"
+  url "https://github.com/lucasnevespereira/canape/archive/refs/tags/v0.9.0.tar.gz"
+  sha256 "0083d21e4dc4020c75c6344d9baf6f6798340810d63fe182a0ce0f5af8c6e7d7"
   license "MIT"
 
   depends_on "go" => :build
