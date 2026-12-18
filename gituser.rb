@@ -1,8 +1,8 @@
 class Gituser < Formula
   desc "Switch between git accounts easily"
   homepage "https://github.com/lucasnevespereira/go-gituser"
-  url "https://github.com/lucasnevespereira/go-gituser/archive/refs/tags/v1.9.1.tar.gz"
-  sha256 "133d5e2918922d6eb7708e7e04a3dddcaf3a5bcea6b1f64164057f5f4b015c6d"
+  url "https://github.com/lucasnevespereira/go-gituser/archive/refs/tags/v1.9.2.tar.gz"
+  sha256 "56f7073c5840c1464c2db62cf950fa43eb1c2aabfce1b6779a10a10da5b75a42"
   license "MIT"
 
   depends_on "go" => :build
